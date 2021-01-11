@@ -24,7 +24,7 @@ database
 - CREATE / READ a reply to a comment
 
 ### DATABASE SCHEMA ###
-![bloggies-database-diagram](https://i.imgur.com/qTdSjmJ.png)
+![bloggies-database-diagram](https://i.imgur.com/qTdSjmJ.png)  
 Tables: 
 - **users**
 - **posts**
